@@ -30,13 +30,6 @@ helixprimer-theme/
    - `hero-image.png`
    - `about-image.gif`
 
-## Kenapa CSS Tidak Muncul Sebelumnya?
-
-Masalah umum WordPress theme:
-- `wp_head()` di header.php **wajib ada** agar style.css ter-enqueue
-- `wp_footer()` di footer.php **wajib ada** agar JS ter-load
-- Semua class CSS menggunakan prefix `hp-` untuk menghindari konflik dengan plugin
-
 ## Color Palette
 
 | Nama       | Hex       |
